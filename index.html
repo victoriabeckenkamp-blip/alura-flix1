@@ -1,57 +1,53 @@
-<!DOCTYPE html>
-<html lang="pt-BR" class="dark">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Guiminamflix</title>
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        'chakra-petch': ['"Chakra Petch"', 'sans-serif'],
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        body {
-            font-family: 'Chakra Petch', sans-serif;
-            background-color: #9a3ed8;
-            color: white;
-            padding: 0;
-            margin: 0;
-            overflow-x: hidden;
-        }
+<html lang="pt-BR">
 
-        /* Custom selection color */
-        ::selection {
-            background-color: #106ce4de;
-            color: #1a1a1a;
-        }
-        
-        /* Iframe aspect ratio */
-        .video-container {
-            position: relative;
-            width: 100%;
-            padding-top: 56.25%; /* 16:9 Aspect Ratio */
-        }
-        
-        .video-container iframe {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            border-radius: 0.75rem; /* rounded-xl */
-        }
-    </style>
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap"
+        rel="stylesheet">
+    <title>Guiminamflix</title>
 </head>
 
-<body class="bg-gray-950 text-white min-h-screen">
-    <header class="text-4xl sm:text-5xl font-extrabold text-center py-6 px-4 bg-gray-900 shadow-lg text-emerald-400">
-        GUIMINAMFLIX
-    </header>
+<body>
+    <header>GUIMINAMFLIX</header>
+
+    <section class="chamada">
+        <div class="chamada-texto">
+            <h1>BREAKING BAD</h1>
+            <p>#walterwhite</p>
+        </div>
+
+        <div>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/pQk8sBwYyQo?si=f9n1M2S_kO-y-n-Z"
+                title="Trailer Oficial de Breaking Bad" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+    </section>
+
+    <section class="categoria">
+        <h2>Vídeos de Breaking Bad e El Camino</h2>
+        <div class="categoria-videos">
+            <a href="https://www.youtube.com/watch?v=lSDh6x0T92Q">
+                <img src="https://img.youtube.com/vi/lSDh6x0T92Q/maxresdefault.jpg" alt="Miniatura do trailer do filme El Camino" />
+            </a>
+            <a href="https://www.youtube.com/watch?v=HN4OYD9j26E">
+                <img src="https://img.youtube.com/vi/HN4OYD9j26E/maxresdefault.jpg" alt="Miniatura do trailer da série Better Call Saul" />
+            </a>
+            <a href="https://www.youtube.com/watch?v=wz6rG492Qk0">
+                <img src="https://img.youtube.com/vi/wz6rG492Qk0/maxresdefault.jpg" alt="Miniatura de cena clássica 'Say My Name'" />
+            </a>
+            <a href="https://www.youtube.com/watch?v=F_S5d_W_Y60">
+                <img src="https://img.youtube.com/vi/F_S5d_W_Y60/maxresdefault.jpg" alt="Miniatura de melhores momentos de Jesse Pinkman" />
+            </a>
+            <a href="https://www.youtube.com/watch?v=NtsbL-R_8o4">
+                <img src="https://img.youtube.com/vi/NtsbL-R_8o4/maxresdefault.jpg" alt="Miniatura de melhores momentos de Walter White" />
+            </a>
+        </div>
+    </section>
+
+</body>
+
+</html>
